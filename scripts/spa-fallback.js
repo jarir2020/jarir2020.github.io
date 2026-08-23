@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const dist = resolve(process.cwd(), 'dist')
@@ -30,3 +30,23 @@ const redirectScript = `
 const fourOhFour = html.replace('</head>', redirectScript + '</head>')
 writeFileSync(dst, fourOhFour, 'utf8')
 console.log('Wrote dist/404.html (SPA deep-link fallback for GitHub Pages)')
+
+// Give public BrowserRouter routes real 200 responses. GitHub Pages serves
+// 404.html with a 404 status, which is fine for the private panel fallback but
+// causes crawlers to reject the public URLs listed in the sitemap.
+const publicRoutes = ['about', 'work', 'projects', 'blog', 'contact']
+const posts = JSON.parse(
+  readFileSync(resolve(process.cwd(), 'src/data/blog.json'), 'utf8'),
+)
+const routePaths = [
+  ...publicRoutes,
+  ...posts.map((post) => `blog/${post.slug}`),
+]
+
+for (const routePath of routePaths) {
+  const routeDir = resolve(dist, routePath)
+  mkdirSync(routeDir, { recursive: true })
+  writeFileSync(resolve(routeDir, 'index.html'), html, 'utf8')
+}
+
+console.log(`Wrote ${routePaths.length} public route entry points`)
