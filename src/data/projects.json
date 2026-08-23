@@ -40,7 +40,7 @@
     "url": "https://younichostel.com/",
     "repo": null,
     "type": "private",
-    "featured": false,
+    "featured": true,
     "description": "An online service for affordable hostel accommodations across Dhaka."
   },
   {
@@ -51,7 +51,7 @@
     "url": "https://github.com/jarir2020/Inventory-Management-System",
     "repo": "https://github.com/jarir2020/Inventory-Management-System",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "An inventory management system built with Laravel and React.js."
   },
   {
@@ -62,7 +62,7 @@
     "url": "https://github.com/jarir2020/Onion-POS",
     "repo": "https://github.com/jarir2020/Onion-POS",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A point-of-sale management software built with Laravel and React.js."
   },
   {
@@ -73,7 +73,7 @@
     "url": "https://github.com/jarir2020/School-Coaching-LMS",
     "repo": "https://github.com/jarir2020/School-Coaching-LMS",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A school, LMS, and coaching center platform with three switchable frontends and one backend."
   },
   {
@@ -84,7 +84,7 @@
     "url": "https://github.com/jarir2020/Hospital-Management-System-ASP.net-",
     "repo": "https://github.com/jarir2020/Hospital-Management-System-ASP.net-",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A hospital management system built with ASP.NET."
   },
   {
@@ -95,7 +95,7 @@
     "url": "https://github.com/jarir2020/ERP",
     "repo": "https://github.com/jarir2020/ERP",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "ERP software for managing sales, products, and related business workflows."
   },
   {
@@ -106,7 +106,7 @@
     "url": "https://github.com/jarir2020/Course-Selling-Website",
     "repo": "https://github.com/jarir2020/Course-Selling-Website",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A platform for selling courses and software products."
   },
   {
@@ -117,7 +117,7 @@
     "url": "https://github.com/jarir2020/PayRoll-Management-Sytem-Demo",
     "repo": "https://github.com/jarir2020/PayRoll-Management-Sytem-Demo",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A payroll management system built with raw PHP."
   },
   {
@@ -128,7 +128,7 @@
     "url": "https://github.com/jarir2020/PGBrowser",
     "repo": "https://github.com/jarir2020/PGBrowser",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A GUI-like equivalent of phpMyAdmin for browsing PostgreSQL databases."
   },
   {
@@ -139,7 +139,7 @@
     "url": "https://github.com/jarir2020/jarir-nemesis",
     "repo": "https://github.com/jarir2020/jarir-nemesis",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A high-performance, zero-dependency PHP framework designed for scalable SaaS platforms and robust APIs. Install with `composer create-project jarir/nemesis-framework`."
   },
   {
@@ -150,7 +150,7 @@
     "url": "https://github.com/jarir2020/ghost-js",
     "repo": "https://github.com/jarir2020/ghost-js",
     "type": "open-source",
-    "featured": false,
+    "featured": true,
     "description": "A compiler-first, high-performance reactive framework. Install with `npx @ghost-js/cli create my-app`."
   },
   {
@@ -161,7 +161,7 @@
     "url": "https://github.com/jarir2020/Pentest-PlayGround",
     "repo": "https://github.com/jarir2020/Pentest-PlayGround",
     "type": "pentest",
-    "featured": false,
+    "featured": true,
     "description": "A deliberately vulnerable web application for practicing modern and classic penetration testing skills, combining classic PHP/MySQL flaws with modern React SPA and API vulnerabilities."
   }
 ]

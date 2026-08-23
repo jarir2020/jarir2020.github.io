@@ -1,5 +1,29 @@
 [
   {
+    "id": "laravel-nextjs-lms-architecture",
+    "title": "A Practical Architecture for Laravel + Next.js LMS Features",
+    "slug": "laravel-nextjs-lms-architecture",
+    "date": "2026-08-23",
+    "excerpt": "A learning platform grows faster than its first dashboard. Here is a practical way to separate workflows, API contracts, and frontend responsibilities before every feature becomes a rewrite.",
+    "tags": ["laravel", "next.js", "architecture", "lms"]
+  },
+  {
+    "id": "microservices-failure-boundaries",
+    "title": "Microservices Should Follow Failure Boundaries",
+    "slug": "microservices-failure-boundaries",
+    "date": "2026-08-16",
+    "excerpt": "Splitting an application by tables creates distributed complexity without creating useful independence. Start with workflows, failure modes, and ownership instead.",
+    "tags": ["microservices", "laravel", "backend", "architecture"]
+  },
+  {
+    "id": "api-contracts-web-mobile",
+    "title": "API Contracts That Survive Web and Mobile Clients",
+    "slug": "api-contracts-web-mobile",
+    "date": "2026-08-09",
+    "excerpt": "When React, Next.js, and Android clients share an API, small inconsistencies become expensive. These boring contract decisions prevent a lot of client-side guessing.",
+    "tags": ["api", "php", "laravel", "testing"]
+  },
+  {
     "id": "laravel-service-classes",
     "title": "Stop Stuffing Controllers — Service Classes in Laravel",
     "slug": "laravel-service-classes",
