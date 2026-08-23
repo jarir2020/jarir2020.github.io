@@ -22,7 +22,7 @@
     "Other Languages": ["C", "C++", "Python", "Java", "Bash"],
     "Version Control": ["Git", "GitHub"],
     "Databases": ["MySQL", "PostgreSQL", "SQLite"],
-    "Design Patterns": ["Modular", "Repository", "Monolithic", "Microservice"],
+    "Design Patterns": ["MVC", "Modular", "Repository", "Monolithic", "Microservice"],
     "Testing Tools": ["Postman", "Burp Suite", "OWASP ZAP", "Playwright", "Selenium"],
     "Deployment Tools": ["GitHub Actions", "FileZilla", "CI/CD", "Vercel / Netlify", "Heroku"],
     "AI Tools": ["Claude", "Cursor", "Antigravity", "GitHub Copilot", "Codex", "OmniRoute"],
