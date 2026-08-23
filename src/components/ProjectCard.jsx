@@ -10,9 +10,9 @@ const typeBadge = {
 export default function ProjectCard({ project }) {
   const badge = typeBadge[project.type] || typeBadge['open-source']
   return (
-    <article className="group rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 overflow-hidden flex flex-col hover:border-brand-500 dark:hover:border-brand-500 transition-colors">
-      <div className="aspect-video bg-gradient-to-br from-neutral-100 to-neutral-200 dark:from-neutral-800 dark:to-neutral-900 flex items-center justify-center">
-        <span className="text-3xl font-bold text-neutral-300 dark:text-neutral-700">
+    <article className="group rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/75 dark:bg-slate-900/75 overflow-hidden flex flex-col hover:border-brand-500 dark:hover:border-brand-500 transition-colors shadow-sm shadow-blue-100/60 dark:shadow-none">
+      <div className="aspect-video bg-gradient-to-br from-blue-100 via-sky-100 to-cyan-100 dark:from-slate-800 dark:via-blue-950 dark:to-slate-900 flex items-center justify-center">
+        <span className="text-3xl font-bold text-blue-300 dark:text-blue-800">
           {project.name.charAt(0)}
         </span>
       </div>

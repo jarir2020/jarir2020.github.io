@@ -1,5 +1,29 @@
 [
   {
+    "id": "jobs-that-fail-loudly",
+    "title": "A Queue Job Is a User-Facing Feature",
+    "slug": "jobs-that-fail-loudly",
+    "date": "2026-08-23",
+    "excerpt": "PDF generation, notifications, imports, and AI work may run in the background, but users still need honest status, retries, and failure messages.",
+    "tags": ["laravel", "queues", "backend", "reliability"]
+  },
+  {
+    "id": "api-performance-budget",
+    "title": "The API Performance Budget I Use Before Optimizing",
+    "slug": "api-performance-budget",
+    "date": "2026-08-20",
+    "excerpt": "Fast APIs are not just about database queries. Break request time into measurable stages before reaching for a cache or rewriting a controller.",
+    "tags": ["api", "performance", "php", "laravel"]
+  },
+  {
+    "id": "react-capacitor-mobile-boundary",
+    "title": "React + Capacitor: Keep the Mobile Boundary Small",
+    "slug": "react-capacitor-mobile-boundary",
+    "date": "2026-08-17",
+    "excerpt": "A web app can become a useful mobile product with Capacitor, but only if browser code, native capabilities, permissions, and offline behavior have clear boundaries.",
+    "tags": ["react", "capacitor", "mobile", "javascript"]
+  },
+  {
     "id": "laravel-nextjs-lms-architecture",
     "title": "A Practical Architecture for Laravel + Next.js LMS Features",
     "slug": "laravel-nextjs-lms-architecture",

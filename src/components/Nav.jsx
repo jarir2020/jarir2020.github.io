@@ -17,7 +17,7 @@ export default function Nav() {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 backdrop-blur bg-white/80 dark:bg-neutral-950/80 border-b border-neutral-200 dark:border-neutral-800">
+    <header className="sticky top-0 z-50 backdrop-blur bg-sky-50/80 dark:bg-slate-950/80 border-b border-blue-200/70 dark:border-slate-800">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         <Link to="/" className="text-lg font-bold tracking-tight">
           {profile.shortName}<span className="text-brand-500">.</span>
@@ -56,7 +56,7 @@ export default function Nav() {
       </div>
 
       {open && (
-        <div className="md:hidden border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950">
+        <div className="md:hidden border-t border-blue-200/70 dark:border-slate-800 bg-sky-50 dark:bg-slate-950">
           <nav className="max-w-6xl mx-auto px-4 py-2 flex flex-col">
             {links.map((l) => (
               <NavLink

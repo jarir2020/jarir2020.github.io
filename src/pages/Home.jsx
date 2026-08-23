@@ -53,7 +53,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-neutral-200 dark:border-neutral-800">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-blue-200/70 dark:border-slate-800">
         <SectionHeader eyebrow="Selected work" title="Featured Projects"
                        subtitle="A few of the things I've built or am actively maintaining." />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -68,7 +68,7 @@ export default function Home() {
       </section>
 
       {recentPosts.length > 0 && (
-        <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-neutral-200 dark:border-neutral-800">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-blue-200/70 dark:border-slate-800">
           <SectionHeader eyebrow="Writing" title="From the Blog"
                          subtitle="Notes on what I build, break, and learn." />
           <div className="grid sm:grid-cols-2 gap-6">
@@ -77,7 +77,7 @@ export default function Home() {
         </section>
       )}
 
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-neutral-200 dark:border-neutral-800">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-blue-200/70 dark:border-slate-800">
         <div className="rounded-lg bg-gradient-to-br from-brand-50 to-brand-100 dark:from-brand-900/20 dark:to-brand-800/20 p-8 sm:p-12 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold mb-3">Got a project in mind?</h2>
           <p className="text-neutral-600 dark:text-neutral-400 mb-6 max-w-xl mx-auto">

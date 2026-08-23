@@ -60,7 +60,7 @@ export default function BlogPost() {
         <ArrowLeft size={14} /> All posts
       </Link>
 
-      <header className="mb-8 pb-8 border-b border-neutral-200 dark:border-neutral-800">
+      <header className="mb-8 pb-8 border-b border-blue-200/70 dark:border-slate-800">
         <div className="flex items-center gap-2 text-sm text-neutral-500 mb-3">
           <Calendar size={14} /> {fmtDate(meta.date)}
         </div>

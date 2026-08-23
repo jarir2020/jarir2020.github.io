@@ -3,7 +3,7 @@ import profile from '../data/profile.json'
 
 export default function Footer() {
   return (
-    <footer className="border-t border-neutral-200 dark:border-neutral-800 mt-16">
+    <footer className="border-t border-blue-200/70 dark:border-slate-800 mt-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-sm text-neutral-500">
           &copy; {new Date().getFullYear()} {profile.name}. All rights reserved.

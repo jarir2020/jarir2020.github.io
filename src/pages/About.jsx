@@ -33,7 +33,7 @@ export default function About() {
       <h3 className="text-2xl font-bold mb-6">Skills</h3>
       <div className="grid sm:grid-cols-2 gap-6">
         {Object.entries(profile.skills).map(([category, items]) => (
-          <div key={category} className="rounded-lg border border-neutral-200 dark:border-neutral-800 p-5">
+          <div key={category} className="rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/45 dark:bg-slate-900/30 p-5">
             <h4 className="font-semibold mb-3 capitalize">{category}</h4>
             <div className="flex flex-wrap gap-1.5">
               {items.map((s) => <Tag key={s}>{s}</Tag>)}

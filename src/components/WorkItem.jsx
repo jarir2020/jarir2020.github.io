@@ -2,7 +2,7 @@ import Tag from './Tag.jsx'
 
 export default function WorkItem({ item }) {
   return (
-    <article className="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-6">
+    <article className="rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/75 dark:bg-slate-900/75 p-6 shadow-sm shadow-blue-100/60 dark:shadow-none">
       <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
         <div>
           <h3 className="font-bold text-lg">{item.role}</h3>

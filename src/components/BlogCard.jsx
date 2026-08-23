@@ -12,7 +12,7 @@ function fmtDate(d) {
 
 export default function BlogCard({ post }) {
   return (
-    <article className="group rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-5 hover:border-brand-500 dark:hover:border-brand-500 transition-colors">
+    <article className="group rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/75 dark:bg-slate-900/75 p-5 hover:border-brand-500 dark:hover:border-brand-500 transition-colors shadow-sm shadow-blue-100/60 dark:shadow-none">
       <div className="flex items-center gap-2 text-xs text-neutral-500 mb-2">
         <Calendar size={14} /> {fmtDate(post.date)}
       </div>
