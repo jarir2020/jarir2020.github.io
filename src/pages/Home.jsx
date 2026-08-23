@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Github, Linkedin, Mail } from 'lucide-react'
+import { ArrowRight, Boxes, Github, Linkedin, Mail, Package } from 'lucide-react'
 import profile from '../data/profile.json'
 import projects from '../data/projects.json'
 import blog from '../data/blog.json'
@@ -48,6 +48,10 @@ export default function Home() {
              className="hover:text-neutral-900 dark:hover:text-neutral-100"><Github size={20} /></a>
           <a href={profile.socials.linkedin} target="_blank" rel="noreferrer noopener" aria-label="LinkedIn"
              className="hover:text-neutral-900 dark:hover:text-neutral-100"><Linkedin size={20} /></a>
+          <a href={profile.socials.npm} target="_blank" rel="noreferrer noopener" aria-label="npm"
+             className="hover:text-neutral-900 dark:hover:text-neutral-100"><Package size={20} /></a>
+          <a href={profile.socials.packagist} target="_blank" rel="noreferrer noopener" aria-label="Packagist"
+             className="hover:text-neutral-900 dark:hover:text-neutral-100"><Boxes size={20} /></a>
           <a href={`mailto:${profile.email}`} aria-label="Email"
              className="hover:text-neutral-900 dark:hover:text-neutral-100"><Mail size={20} /></a>
         </div>

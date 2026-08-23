@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from 'lucide-react'
+import { Boxes, Github, Linkedin, Mail, Package } from 'lucide-react'
 import profile from '../data/profile.json'
 
 export default function Footer() {
@@ -18,6 +18,16 @@ export default function Footer() {
              className="p-2 rounded-md hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-600 dark:text-neutral-400"
              aria-label="LinkedIn">
             <Linkedin size={18} />
+          </a>
+          <a href={profile.socials.npm} target="_blank" rel="noreferrer noopener"
+             className="p-2 rounded-md hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-600 dark:text-neutral-400"
+             aria-label="npm">
+            <Package size={18} />
+          </a>
+          <a href={profile.socials.packagist} target="_blank" rel="noreferrer noopener"
+             className="p-2 rounded-md hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-600 dark:text-neutral-400"
+             aria-label="Packagist">
+            <Boxes size={18} />
           </a>
           <a href={`mailto:${profile.email}`}
              className="p-2 rounded-md hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-600 dark:text-neutral-400"

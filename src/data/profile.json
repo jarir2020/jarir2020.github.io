@@ -10,7 +10,9 @@
   "bio": "Full Stack Developer specializing in PHP/Laravel, React and Next.js with 3+ years of experience building business applications, LMS platforms, ERP/POS systems and REST APIs. Experienced in PostgreSQL/MySQL, microservice architecture, AI integrations and performance-focused backend development.",
   "socials": {
     "github": "https://github.com/jarir2020",
-    "linkedin": "https://www.linkedin.com/in/jarir-fullstack/"
+    "linkedin": "https://www.linkedin.com/in/jarir-fullstack/",
+    "npm": "https://www.npmjs.com/~jarir2020",
+    "packagist": "https://packagist.org/users/jarircse16/packages/"
   },
   "skills": {
     "Back-end Technologies": ["PHP", "Laravel", "Yii", "Symfony", "CodeIgniter", "Lumen", "FastAPI", "ASP.NET", "WordPress"],
