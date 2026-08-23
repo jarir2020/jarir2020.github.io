@@ -1,74 +1,167 @@
 [
   {
-    "id": "unichat",
-    "name": "Unichat",
-    "tagline": "University communications & learning platform",
-    "stack": ["React", "Next.js", "Node", "PostgreSQL", "TailwindCSS"],
-    "url": "https://unichat.ilmino.com/",
+    "id": "bengali-islamic-institute",
+    "name": "Bengali Islamic Institute",
+    "tagline": "Online Islamic course shop",
+    "stack": ["React.js", "Yii"],
+    "url": "https://bengaliislamicinstitute.com/",
     "repo": null,
     "type": "private",
-    "image": "/assets/projects/unichat.png",
     "featured": true,
-    "description": "A platform for university workflows — messaging, course material delivery, and student-facing learning flows. Multi-tenant, role-based access, real-time updates."
+    "description": "A small online shop for selling Islamic courses, built for a Bangladeshi client."
   },
   {
     "id": "vertex-bcs",
     "name": "Vertex for BCS",
-    "tagline": "BCS exam preparation platform — reconstructed",
-    "stack": ["Laravel", "React", "MySQL", "TailwindCSS"],
+    "tagline": "Online coaching center platform",
+    "stack": ["React.js", "Yii"],
     "url": "https://vertex.nextstagesoftware.com/",
     "repo": null,
     "type": "private",
-    "image": "/assets/projects/vertex.png",
     "featured": true,
-    "description": "Reconstructed exam-prep platform for BCS aspirants. Question banks, mock tests with timed scoring, performance analytics, and a content-management backend."
+    "description": "An online coaching center platform designed to educate BCS examinees."
   },
   {
-    "id": "universal-spa",
-    "name": "Universal SPA",
-    "tagline": "Drop-in SPA package for Laravel",
-    "stack": ["Laravel", "PHP", "JavaScript", "Composer"],
-    "url": "https://github.com/jarir2020/universal-spa",
-    "repo": "https://github.com/jarir2020/universal-spa",
-    "type": "open-source",
-    "image": "/assets/projects/universal-spa.png",
+    "id": "unichat",
+    "name": "Unichat",
+    "tagline": "AI-powered LMS for online education",
+    "stack": ["Laravel", "Next.js", "Nest.js"],
+    "url": "https://unichat.ilmino.com/",
+    "repo": null,
+    "type": "private",
     "featured": true,
-    "description": "A Laravel package that gives any Laravel app SPA-style routing & navigation without rewriting the frontend. Designed to be added with one Composer install."
+    "description": "An AI-powered learning management system for online education."
+  },
+  {
+    "id": "younic-hostel-management",
+    "name": "Younic Hostel Management",
+    "tagline": "Affordable hostel accommodation service",
+    "stack": ["Laravel", "Inertia.js", "React.js", "Next.js"],
+    "url": "https://younichostel.com/",
+    "repo": null,
+    "type": "private",
+    "featured": false,
+    "description": "An online service for affordable hostel accommodations across Dhaka."
+  },
+  {
+    "id": "inventory-management-system",
+    "name": "Inventory Management System",
+    "tagline": "Laravel and React inventory management",
+    "stack": ["Laravel", "React.js"],
+    "url": "https://github.com/jarir2020/Inventory-Management-System",
+    "repo": "https://github.com/jarir2020/Inventory-Management-System",
+    "type": "open-source",
+    "featured": false,
+    "description": "An inventory management system built with Laravel and React.js."
+  },
+  {
+    "id": "pos-software",
+    "name": "POS Software",
+    "tagline": "Laravel and React point-of-sale system",
+    "stack": ["Laravel", "React.js"],
+    "url": "https://github.com/jarir2020/Onion-POS",
+    "repo": "https://github.com/jarir2020/Onion-POS",
+    "type": "open-source",
+    "featured": false,
+    "description": "A point-of-sale management software built with Laravel and React.js."
+  },
+  {
+    "id": "school-and-lms",
+    "name": "School and LMS",
+    "tagline": "Switchable school, LMS, and coaching frontends",
+    "stack": ["Laravel", "HTMX"],
+    "url": "https://github.com/jarir2020/School-Coaching-LMS",
+    "repo": "https://github.com/jarir2020/School-Coaching-LMS",
+    "type": "open-source",
+    "featured": false,
+    "description": "A school, LMS, and coaching center platform with three switchable frontends and one backend."
+  },
+  {
+    "id": "hospital-management-system",
+    "name": "Hospital Management System",
+    "tagline": "ASP.NET hospital management platform",
+    "stack": ["ASP.NET"],
+    "url": "https://github.com/jarir2020/Hospital-Management-System-ASP.net-",
+    "repo": "https://github.com/jarir2020/Hospital-Management-System-ASP.net-",
+    "type": "open-source",
+    "featured": false,
+    "description": "A hospital management system built with ASP.NET."
+  },
+  {
+    "id": "erp-software",
+    "name": "ERP Software",
+    "tagline": "Sales and product management ERP",
+    "stack": ["Laravel", "Vue.js"],
+    "url": "https://github.com/jarir2020/ERP",
+    "repo": "https://github.com/jarir2020/ERP",
+    "type": "open-source",
+    "featured": false,
+    "description": "ERP software for managing sales, products, and related business workflows."
+  },
+  {
+    "id": "course-selling-website",
+    "name": "Course Selling Website",
+    "tagline": "Course and software product sales platform",
+    "stack": ["Laravel", "Vue.js"],
+    "url": "https://github.com/jarir2020/Course-Selling-Website",
+    "repo": "https://github.com/jarir2020/Course-Selling-Website",
+    "type": "open-source",
+    "featured": false,
+    "description": "A platform for selling courses and software products."
+  },
+  {
+    "id": "payroll-management-system",
+    "name": "Payroll Management System",
+    "tagline": "Raw PHP payroll management system",
+    "stack": ["PHP", "HTML", "CSS", "JavaScript"],
+    "url": "https://github.com/jarir2020/PayRoll-Management-Sytem-Demo",
+    "repo": "https://github.com/jarir2020/PayRoll-Management-Sytem-Demo",
+    "type": "open-source",
+    "featured": false,
+    "description": "A payroll management system built with raw PHP."
   },
   {
     "id": "pgbrowser",
     "name": "PGBrowser",
     "tagline": "PostgreSQL browser in PHP",
-    "stack": ["PHP", "PostgreSQL", "HTML", "CSS"],
+    "stack": ["PHP", "HTML", "Tailwind", "JavaScript"],
     "url": "https://github.com/jarir2020/PGBrowser",
     "repo": "https://github.com/jarir2020/PGBrowser",
     "type": "open-source",
-    "image": "/assets/projects/pgbrowser.png",
     "featured": false,
-    "description": "A lightweight web UI for browsing PostgreSQL databases. Schema view, table browsing, query runner — single-file PHP, no frameworks."
+    "description": "A GUI-like equivalent of phpMyAdmin for browsing PostgreSQL databases."
   },
   {
-    "id": "music-station",
-    "name": "Jarir's Music Station",
-    "tagline": "Personal music streaming UI",
-    "stack": ["React", "Vite", "TailwindCSS"],
-    "url": "https://jarir-s-music-station-ruddy.vercel.app/",
-    "repo": null,
+    "id": "nemesis-php-framework",
+    "name": "Nemesis PHP Framework",
+    "tagline": "Zero-dependency PHP framework",
+    "stack": ["PHP"],
+    "url": "https://github.com/jarir2020/jarir-nemesis",
+    "repo": "https://github.com/jarir2020/jarir-nemesis",
     "type": "open-source",
-    "image": "/assets/projects/music-station.png",
     "featured": false,
-    "description": "Reconstructed personal music station — playlists, player UI, smooth transitions. Built for the joy of building."
+    "description": "A high-performance, zero-dependency PHP framework designed for scalable SaaS platforms and robust APIs. Install with `composer create-project jarir/nemesis-framework`."
+  },
+  {
+    "id": "ghost-js",
+    "name": "Ghost.js",
+    "tagline": "Compiler-first JavaScript framework",
+    "stack": ["JavaScript"],
+    "url": "https://github.com/jarir2020/ghost-js",
+    "repo": "https://github.com/jarir2020/ghost-js",
+    "type": "open-source",
+    "featured": false,
+    "description": "A compiler-first, high-performance reactive framework. Install with `npx @ghost-js/cli create my-app`."
   },
   {
     "id": "pentest-playground",
-    "name": "DVWA Resurrection — Pentest Playground",
-    "tagline": "Vulnerable web app for hands-on pentesting practice",
-    "stack": ["PHP", "MySQL", "Docker"],
+    "name": "PenTestPlayGround",
+    "tagline": "Vulnerable web app for pentesting practice",
+    "stack": ["PHP", "HTML", "CSS", "JavaScript"],
     "url": "https://github.com/jarir2020/Pentest-PlayGround",
     "repo": "https://github.com/jarir2020/Pentest-PlayGround",
     "type": "pentest",
-    "image": "/assets/projects/pentest.png",
     "featured": false,
-    "description": "A reconstructed DVWA-style playground for practicing OWASP Top 10 attacks: SQL injection, XSS, CSRF, command injection, broken auth. Intentionally vulnerable — runs locally for training only."
+    "description": "A deliberately vulnerable web application for practicing modern and classic penetration testing skills, combining classic PHP/MySQL flaws with modern React SPA and API vulnerabilities."
   }
 ]

@@ -1,15 +1,58 @@
 [
   {
-    "id": "current-role",
-    "company": "Self / Freelance",
-    "role": "Full-Stack Developer",
-    "start": "2023",
+    "id": "auto-pilot-ai-solution",
+    "company": "Auto Pilot AI Solution",
+    "location": "Uttara, Dhaka",
+    "role": "Full Stack Developer",
+    "start": "01/08/2026",
     "end": "Present",
-    "stack": ["Laravel", "React", "Node", "Postgres", "MySQL"],
+    "stack": ["Laravel", "Next.js"],
     "highlights": [
-      "Built and maintain Vertex (BCS exam prep) and Unichat platforms",
-      "Shipped universal-spa Laravel package",
-      "Owner-operator for client projects end-to-end"
+      "Developing websites with Laravel and Next.js",
+      "Creating hostel management websites",
+      "Creating investor management websites",
+      "Creating school websites"
+    ]
+  },
+  {
+    "id": "ilm-ai",
+    "company": "ILM AI LTD",
+    "location": "UK (Remote)",
+    "role": "Full Stack Developer",
+    "start": "01/12/2025",
+    "end": "01/07/2026",
+    "stack": ["Laravel", "Next.js", "PostgreSQL", "Microservices", "AI"],
+    "highlights": [
+      "Developed an LMS for students with Laravel, Next.js, and PostgreSQL, including separate teacher, student, guardian, and admin dashboards",
+      "Built AI-assisted question answering and instant exam score evaluation into the learning platform",
+      "Worked across authentication, PDF generation, Excel import, PDF parsing, payment, and notification microservices"
+    ]
+  },
+  {
+    "id": "astha-insight",
+    "company": "Astha Insight",
+    "location": "Rajshahi",
+    "role": "Backend Developer",
+    "start": "01/05/2024",
+    "end": "18/11/2025",
+    "stack": ["PHP", "Laravel", "Yii", "Symfony", "MySQL"],
+    "highlights": [
+      "Created APIs with raw PHP, Laravel, Yii, and Symfony using MySQL for frontend and Android developers",
+      "Tested APIs to ensure consistency across frontend and mobile applications",
+      "Fixed bugs and maintained existing projects"
+    ]
+  },
+  {
+    "id": "dream71-bangladesh",
+    "company": "Dream71 Bangladesh Limited",
+    "location": "Basundhara R/A, Dhaka",
+    "role": "Full Stack Developer",
+    "start": "01/02/2023",
+    "end": "31/03/2024",
+    "stack": ["Laravel", "Vue.js", "REST APIs"],
+    "highlights": [
+      "Developed and maintained Laravel and Vue.js applications for hostel, investor, and school management",
+      "Implemented role-based workflows and REST APIs"
     ]
   }
 ]
