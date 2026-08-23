@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Boxes, Mail, Github, Linkedin, Package, Send } from 'lucide-react'
+import { Boxes, Mail, Github, Linkedin, MessageCircle, Package, Send } from 'lucide-react'
 import profile from '../data/profile.json'
 import SectionHeader from '../components/SectionHeader.jsx'
 import { setSEO } from '../lib/seo.js'
@@ -28,11 +28,17 @@ export default function Contact() {
       <SectionHeader eyebrow="Say hi" title="Get in Touch"
                      subtitle="Open to freelance work, collaborations, or just interesting conversations." />
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-10">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-10">
         <a href={`mailto:${profile.email}`}
                className="flex items-center gap-2 p-4 rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/45 dark:bg-slate-900/30 hover:border-brand-500 transition-colors">
           <Mail size={18} className="text-brand-600 dark:text-brand-400" />
           <span className="text-sm truncate">{profile.email}</span>
+        </a>
+        <a href={profile.socials.whatsapp} target="_blank" rel="noreferrer noopener"
+               className="flex items-center gap-2 p-4 rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/45 dark:bg-slate-900/30 hover:border-brand-500 transition-colors"
+               aria-label="WhatsApp +8801615406040">
+          <MessageCircle size={18} className="text-brand-600 dark:text-brand-400" />
+          <span className="text-sm">+8801615406040</span>
         </a>
         <a href={profile.socials.github} target="_blank" rel="noreferrer noopener"
                className="flex items-center gap-2 p-4 rounded-lg border border-blue-100/80 dark:border-slate-800 bg-white/45 dark:bg-slate-900/30 hover:border-brand-500 transition-colors">
