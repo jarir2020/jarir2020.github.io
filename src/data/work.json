@@ -1,58 +1,60 @@
 [
   {
-    "id": "auto-pilot-ai-solution",
-    "company": "Auto Pilot AI Solution",
-    "location": "Uttara, Dhaka",
-    "role": "Full Stack Developer",
-    "start": "01/08/2026",
+    "id": "autopilot-ai-solution",
+    "company": "Autopilot AI Solution — Dhaka, Bangladesh",
+    "location": "Dhaka, Bangladesh",
+    "role": "Full Stack Engineer",
+    "start": "Aug 2026",
     "end": "Present",
-    "stack": ["Laravel", "Next.js"],
+    "stack": ["Laravel", ".NET", "Next.js", "MySQL", "RBAC"],
     "highlights": [
-      "Developing websites with Laravel and Next.js",
-      "Creating hostel management websites",
-      "Creating investor management websites",
-      "Creating school websites"
+      "Stabilized 2 failing legacy web projects (.NET) by debugging broken booking workflows and payment gateway integrations, restoring end-to-end checkout reliability and order completion.",
+      "Built a full-stack Inventory Management System (Laravel, MySQL, Next.js) featuring real-time stock tracking, SKU/order logs, and role-based access control, replacing manual spreadsheets.",
+      "Developed a centralized Customer Care Management System (Laravel, MySQL, Next.js) uniting support ticket intake, agent assignment, and resolution-status tracking across support teams.",
+      "Resolved a post-authentication routing defect by hardening session and intended-route guards, ensuring deterministic main-dashboard onboarding redirects."
     ]
   },
   {
     "id": "ilm-ai",
-    "company": "ILM AI LTD",
-    "location": "UK (Remote)",
-    "role": "Full Stack Developer",
-    "start": "01/12/2025",
-    "end": "01/07/2026",
-    "stack": ["Laravel", "Next.js", "PostgreSQL", "Microservices", "AI"],
+    "company": "ILM AI LTD — London Area, UK (Remote)",
+    "location": "London Area, UK (Remote)",
+    "role": "Full Stack Engineer",
+    "start": "Jan 2026",
+    "end": "Jul 2026",
+    "stack": ["Next.js", ".NET", "Laravel", "PostgreSQL", "Python", "PyMuPDF", "Docling"],
     "highlights": [
-      "Developed an LMS for students with Laravel, Next.js, and PostgreSQL, including separate teacher, student, guardian, and admin dashboards",
-      "Built AI-assisted question answering and instant exam score evaluation into the learning platform",
-      "Worked across authentication, PDF generation, Excel import, PDF parsing, payment, and notification microservices"
+      "Built and deployed a full-stack LMS using Next.js, .NET, and PostgreSQL, unifying student course workflows, role-based access, and AI study modules serving at least 1000 users across 20+ curriculum modules.",
+      "Resolved production LLM hallucinations by adding curriculum context-grounding guardrails that strictly confine responses to approved syllabus data.",
+      "Engineered custom LLM tool-calling interfaces enabling automated semantic retrieval and structured data extraction directly from uploaded PDF documents.",
+      "Decoupled multi-page PDF text and layout parsing into an isolated Python microservice using PyMuPDF and Docling, preventing core Laravel API worker timeouts under heavy extraction loads."
     ]
   },
   {
     "id": "astha-insight",
-    "company": "Astha Insight",
-    "location": "Rajshahi",
-    "role": "Backend Developer",
-    "start": "01/05/2024",
-    "end": "18/11/2025",
-    "stack": ["PHP", "Laravel", "Yii", "Symfony", "MySQL"],
+    "company": "Astha Insight — Rajshahi, Bangladesh",
+    "location": "Rajshahi, Bangladesh",
+    "role": "Back End Developer",
+    "start": "Jan 2024",
+    "end": "Nov 2025",
+    "stack": ["PHP", "Laravel", "Yii", "Symfony", "MySQL", "Postman", "OWASP ZAP"],
     "highlights": [
-      "Created APIs with raw PHP, Laravel, Yii, and Symfony using MySQL for frontend and Android developers",
-      "Tested APIs to ensure consistency across frontend and mobile applications",
-      "Fixed bugs and maintained existing projects"
+      "Developed and optimized backend REST APIs and MySQL queries using composite indexing and N+1 query elimination, cutting server load, dropping response latency, and improving web and mobile API stability.",
+      "Audited API contracts and endpoints before client handoff using Postman and OWASP ZAP, catching functional regressions and security flaws prior to frontend/mobile integration.",
+      "Resolved a critical payment-state vulnerability triggered by mid-transaction network interruptions, ensuring dropped checkout requests cannot bypass settlement verification or corrupt order states.",
+      "Eliminated duplicate-charge race conditions across checkout processing with server-side concurrency guards, preventing repeat customer billing and accounting mismatches."
     ]
   },
   {
     "id": "dream71-bangladesh",
-    "company": "Dream71 Bangladesh Limited",
-    "location": "Basundhara R/A, Dhaka",
+    "company": "Dream71 Bangladesh Limited — Bashundhara R/A, Dhaka",
+    "location": "Bashundhara R/A, Dhaka",
     "role": "Full Stack Developer",
-    "start": "01/02/2023",
-    "end": "31/03/2024",
-    "stack": ["Laravel", "Vue.js", "REST APIs"],
+    "start": "Feb 2023",
+    "end": "Dec 2023",
+    "stack": ["Laravel", "Vue.js", "MySQL", "REST APIs", "RBAC"],
     "highlights": [
-      "Developed and maintained Laravel and Vue.js applications for hostel, investor, and school management",
-      "Implemented role-based workflows and REST APIs"
+      "Developed and maintained Laravel and Vue.js web applications for institutional and client management workflows, implementing role-based access control and REST APIs on delivery schedules.",
+      "Engineered relational database schemas and backend validation rules ensuring consistent multi-role operational workflows across web deployments."
     ]
   }
 ]

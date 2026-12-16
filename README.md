@@ -7,7 +7,7 @@ Personal developer portfolio and technical notes site. Static SPA built with **V
 - **Vite + React 18** — static SPA build
 - **TailwindCSS v4** — utility styling and custom prose rules
 - **Alpine.js** — lightweight DOM interactions
-- **react-router-dom (`HashRouter`)** — GitHub Pages compatible client routing
+- **react-router-dom (`BrowserRouter`)** — clean URL routing with GitHub Pages `404.html` SPA fallback
 - **react-markdown + remark-gfm** — markdown blog rendering
 - **lucide-react** — icons
 - **Data layer:** static JSON + markdown files in `src/data/`

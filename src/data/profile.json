@@ -1,13 +1,13 @@
 {
   "name": "Jarir Ahmed",
   "shortName": "Jarir Ahmed",
-  "role": "Full Stack Developer | PHP/Laravel | React/Next.js",
-  "tagline": "Full Stack Developer specializing in PHP/Laravel, React and Next.js with 3+ years of experience building business applications, LMS platforms, ERP/POS systems and REST APIs. Experienced in PostgreSQL/MySQL, microservice architecture, AI integrations and performance-focused backend development.",
-  "location": "Dhaka",
+  "role": "Full Stack Software Engineer",
+  "tagline": "Full Stack Software Engineer specializing in PHP (Laravel), TypeScript (Next.js), Python microservices, .NET, PostgreSQL, and AI systems.",
+  "location": "Dhaka, Bangladesh",
   "email": "jarirahmedcseruet@gmail.com",
-  "phone": "01615406040",
+  "phone": "+880 1615-406040",
   "cv": "/cv.pdf",
-  "bio": "Full Stack Developer specializing in PHP/Laravel, React and Next.js with 3+ years of experience building business applications, LMS platforms, ERP/POS systems and REST APIs. Experienced in PostgreSQL/MySQL, microservice architecture, AI integrations and performance-focused backend development.",
+  "bio": "Full Stack Software Engineer with 3+ years of production experience across PHP (Laravel), TypeScript (Next.js), Python microservices, .NET, PostgreSQL, and MySQL. Proven track record shipping AI-grounded LMS platforms (serving 1000+ active users across 20+ modules), isolating PDF extraction services, eliminating checkout double-charge race conditions, and optimizing backend REST APIs.",
   "socials": {
     "github": "https://github.com/jarir2020",
     "linkedin": "https://www.linkedin.com/in/jarir-fullstack/",
@@ -16,21 +16,11 @@
     "whatsapp": "https://wa.me/8801615406040"
   },
   "skills": {
-    "Back-end Technologies": ["PHP", "Laravel", "Yii", "Symfony", "CodeIgniter", "Lumen", "FastAPI", "ASP.NET", "WordPress"],
-    "Front-End Technologies": ["HTML", "CSS", "Bootstrap", "Tailwind", "JavaScript", "jQuery", "React.js", "Vue.js", "Inertia.js", "Next.js", "HTMX", "Figma to Code"],
-    "Android Development": ["React Capacitor", "Craco"],
-    "Other Languages": ["C", "C++", "Python", "Java", "Bash"],
-    "Version Control": ["Git", "GitHub"],
-    "Databases": ["MySQL", "PostgreSQL", "SQLite"],
-    "Design Patterns": ["MVC", "Modular", "Repository", "Monolithic", "Microservice"],
-    "Testing Tools": ["Postman", "Burp Suite", "OWASP ZAP", "Playwright", "Selenium"],
-    "Deployment Tools": ["GitHub Actions", "FileZilla", "CI/CD", "Vercel / Netlify", "Heroku"],
-    "AI Tools": ["Claude", "Cursor", "Antigravity", "GitHub Copilot", "Codex", "OmniRoute"],
-    "Operating Systems": ["Windows", "Linux", "macOS"],
-    "Graphic Design": ["Basic OpenGL"],
-    "Basic Skills": ["Object-Oriented Programming", "Data Structures", "Algorithms", "Software Engineering"],
-    "Development Tools": ["VS Code", "Composer", "npm", "MySQL Workbench", "Bash", "XAMPP", "WAMP", "Laragon"],
-    "API Integration": ["bKash", "Steadfast", "SSLCommerz", "Gmail SMTP", "Domain SMTP", "OpenAI API", "Gemini API"],
-    "Others": ["SEO Optimization", "Google AdSense", "Google AdMob"]
+    "Languages": ["PHP", "TypeScript", "JavaScript (ES6+)", "Python", "SQL", "C#", "C++"],
+    "Backend & Architecture": ["Laravel", "Symfony", "Yii", "Node.js (NestJS)", ".NET", "FastAPI", "REST APIs", "Microservices", "Modular & Repository Patterns"],
+    "Frontend": ["React.js", "Next.js", "Vue.js", "Inertia.js", "HTMX", "Tailwind CSS", "HTML5", "CSS3"],
+    "Databases & Caching": ["PostgreSQL", "MySQL", "Redis", "Memcached", "SQLite", "SQL Indexing", "N+1 Query Optimization"],
+    "AI & Document Systems": ["LLM Integration (OpenAI, Gemini)", "Tool/Function Calling", "Context-Grounding Guardrails", "PyMuPDF", "Docling", "MCP Servers"],
+    "Testing, DevOps & Payments": ["Docker", "Git", "GitHub Actions", "CI/CD", "Postman", "OWASP ZAP", "Playwright", "PHPUnit", "SSLCommerz", "bKash"]
   }
 }
