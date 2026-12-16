@@ -1,6 +1,6 @@
 const SESSION_KEY = 'jarir-panel-auth'
 
-const PASSWORD_HASH = '5e2c83a64fbb2b1cd31c84e5c2a6dbf8e7d6f0a3b6d6e6e3f8c4a8b9c4d2f5a7'
+const PANEL_HASH = (import.meta.env.VITE_PANEL_HASH || '').trim().toLowerCase()
 
 async function sha256(text) {
   const buf = new TextEncoder().encode(text)
@@ -11,11 +11,11 @@ async function sha256(text) {
 }
 
 export async function verifyPassword(input) {
-  if (typeof crypto?.subtle === 'undefined') {
-    return input === '@nur0987'
+  if (!PANEL_HASH || typeof input !== 'string' || typeof crypto?.subtle === 'undefined') {
+    return false
   }
   const h = await sha256(input)
-  return h === PASSWORD_HASH || input === '@nur0987'
+  return h === PANEL_HASH
 }
 
 export function isAuthed() {
